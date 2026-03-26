@@ -1,0 +1,81 @@
+/* consultaIA.css */
+
+/* Contenedor principal */
+.consulta-ia-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #d0e0c6; /* verde claro suave para armonizar con el diseño */
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2a3b1f;
+  }
+  
+  /* Título */
+  .consulta-ia-container h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+  
+  /* Párrafo introductorio */
+  .consulta-ia-container p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    line-height: 1.4;
+  }
+  
+  /* Etiqueta del textarea */
+  .consulta-ia-container label {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    display: block;
+  }
+  
+  /* Textarea */
+  .consulta-ia-container textarea {
+    width: 100%;
+    min-height: 140px;
+    padding: 12px;
+    font-size: 1rem;
+    border: 2px solid #7ca66a;
+    border-radius: 8px;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+  }
+  
+  .consulta-ia-container textarea:focus {
+    border-color: #4a6b2a;
+    outline: none;
+  }
+  
+  /* Botón */
+  .consulta-ia-container button {
+    background-color: #4a6b2a;
+    color: white;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+  }
+  
+  .consulta-ia-container button:hover {
+    background-color: #3d5521;
+  }
+  
+  /* Respuesta IA */
+  #respuestaIA {
+    background-color: #f4f9e9;
+    border-left: 4px solid #4a6b2a;
+    padding: 15px 20px;
+    border-radius: 6px;
+    color: #3b4a1f;
+    font-size: 1rem;
+    min-height: 40px;
+    white-space: pre-wrap; /* conserva saltos de línea */
+  }
